@@ -1,0 +1,22 @@
+####inside the GitHub folder
+$ git clone https://github.com/prottoy94/project-simulator--G2
+
+####inside the repo folder or cd project-simulator--G2
+$ git checkout -b feature/T-5 // Creating a new repo and switching from main branch to the new
+$ git add . // Staging changes
+$ git commit -m "Work on feature T-5" // Committing changes with message
+$ git push origin feature/T-5 // Pushing changes in local repo including adding the local repo to the remote repo
+$ git checkout main // Switching back to main branch
+$ git merge feature/T-5 // Merging changes made in the new branch to main branch
+$ git push origin main // Pushing changes in local repo (Updated main branch) to the remote repo
+
+
+$ git status // checking current branch status
+$ git checkout feature/T-5 // switching to task branch
+$ echo "## T-5: Campus Security Module" >> PROJECT_FEATURES.md // making changes
+$ echo "Allows campus security personnel to monitor SOS alerts, track live rides, view emergency details, and respond quickly to safety incidents within the campus.">> PROJECT_FEATURES.md // making changes
+$ echo "**Status: Implemented**" >> PROJECT_FEATURES.md
+$ echo "" >> PROJECT_FEATURES.md
+$ git add PROJECT_FEATURES.md // staging
+$ git commit -m "feat: Campus Security Module (T-5)" // committing with a message
+$ git push -u origin feature/T-5 // pushing to remote repo
